@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this package, please cite it and the accompanying manuscript."
+title: "ppbench: measurement harness and data for the zero-bubble feasibility condition"
+version: 1.0.0
+date-released: 2026-12-24
+type: software
+authors:
+  - family-names: Vuong
+    given-names: Duc Anh
+    orcid: "https://orcid.org/0009-0007-2066-767X"
+    affiliation: "Department of Computer Science, Illinois Institute of Technology"
+license: MIT
+keywords:
+  - pipeline parallelism
+  - zero bubble
+  - performance measurement
+  - distributed training
+  - transformers
+preferred-citation:
+  type: unpublished
+  title: "A feasibility condition for zero-bubble pipeline-parallel training schedules and the measurement of the weight-gradient share"
+  authors:
+    - family-names: Vuong
+      given-names: Duc Anh
+  year: 2026
+  notes: "Manuscript submitted to Performance Evaluation (Elsevier)."

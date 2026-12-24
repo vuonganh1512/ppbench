@@ -1,0 +1,8 @@
+# Required to reproduce the paper (CPU only)
+torch>=2.5
+numpy>=1.24
+matplotlib>=3.7
+
+# Only for the optional GPU extension (scripts/02, scripts/03, ppbench.runner)
+datasets>=2.18
+transformers>=4.40
